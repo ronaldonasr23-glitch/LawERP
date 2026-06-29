@@ -1,0 +1,33 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Local databases
+*.sqlite
+backend/database.sqlite
+
+# Environment configuration
+.env
+backend/.env
+frontend/.env
+.env.local
+.env.*.local
+
+# Build folders
+dist/
+build/
+frontend/dist/
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System & OS Files
+.DS_Store
+Thumbs.db
+
+# Gemini config files
+.gemini/
+.system_generated/
